@@ -1,0 +1,266 @@
+[
+  {
+    "name": "BeamDraft",
+    "website_url": "https://beamdraft.ai",
+    "category": "AI takeoff and estimating software",
+    "vertical": "Construction technology",
+    "buyer": "commercial general contractors and estimators",
+    "hq_country": "USA",
+    "hq_region": "Austin, TX",
+    "founded_year": 2024,
+    "employee_count": 18,
+    "stage": "seed",
+    "description": "AI copilot for construction takeoff, bid leveling, and estimating workflows.",
+    "source": "public_seed",
+    "mutual_connections": 3,
+    "founders": [
+      {
+        "name": "Maya Kline",
+        "title": "CEO",
+        "linkedin_url": "https://linkedin.com/in/maya-kline-demo",
+        "background": "Former preconstruction lead and ML product manager.",
+        "evidence_url": "https://beamdraft.ai/about"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "launch",
+        "title": "Launched bid leveling workspace",
+        "summary": "New product page describes AI-assisted bid leveling for commercial estimating teams.",
+        "signal_date": "2026-06-10",
+        "strength": 0.92,
+        "source": "company_website",
+        "evidence_url": "https://beamdraft.ai/product"
+      },
+      {
+        "signal_type": "hiring",
+        "title": "Hiring first sales engineer",
+        "summary": "Careers page lists sales engineering and construction workflow implementation roles.",
+        "signal_date": "2026-06-12",
+        "strength": 0.88,
+        "source": "careers_page",
+        "evidence_url": "https://beamdraft.ai/careers"
+      },
+      {
+        "signal_type": "customer",
+        "title": "Three contractor logos added",
+        "summary": "Homepage added three regional GC logos and a quote from a VP of preconstruction.",
+        "signal_date": "2026-06-05",
+        "strength": 0.82,
+        "source": "homepage",
+        "evidence_url": "https://beamdraft.ai/customers"
+      }
+    ]
+  },
+  {
+    "name": "PermitLoop",
+    "website_url": "https://permitloop.co",
+    "category": "Permitting workflow automation",
+    "vertical": "Construction technology",
+    "buyer": "homebuilders and specialty contractors",
+    "hq_country": "USA",
+    "hq_region": "Denver, CO",
+    "founded_year": 2023,
+    "employee_count": 22,
+    "stage": "seed",
+    "description": "Workflow software that tracks permits, jurisdiction requirements, and inspection blockers.",
+    "source": "public_seed",
+    "mutual_connections": 2,
+    "founders": [
+      {
+        "name": "Samir Rao",
+        "title": "Co-founder and CEO",
+        "linkedin_url": "https://linkedin.com/in/samir-rao-demo",
+        "background": "Built permitting operations at a national residential developer.",
+        "evidence_url": "https://permitloop.co/team"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "partnership",
+        "title": "Integration with municipal tracking feed",
+        "summary": "Partner page lists jurisdiction status sync for permit operations teams.",
+        "signal_date": "2026-06-08",
+        "strength": 0.86,
+        "source": "company_website",
+        "evidence_url": "https://permitloop.co/integrations"
+      },
+      {
+        "signal_type": "hiring",
+        "title": "Open roles in customer implementation",
+        "summary": "Careers page adds implementation manager roles for contractor onboarding.",
+        "signal_date": "2026-06-03",
+        "strength": 0.76,
+        "source": "careers_page",
+        "evidence_url": "https://permitloop.co/careers"
+      }
+    ]
+  },
+  {
+    "name": "YardCast",
+    "website_url": "https://yardcast.io",
+    "category": "Equipment and materials logistics",
+    "vertical": "Construction technology",
+    "buyer": "civil contractors and fleet managers",
+    "hq_country": "USA",
+    "hq_region": "Phoenix, AZ",
+    "founded_year": 2024,
+    "employee_count": 12,
+    "stage": "pre-seed",
+    "description": "Dispatch and utilization platform for jobsite equipment, rentals, and material deliveries.",
+    "source": "public_seed",
+    "mutual_connections": 1,
+    "founders": [
+      {
+        "name": "Elena Torres",
+        "title": "Founder",
+        "linkedin_url": "https://linkedin.com/in/elena-torres-demo",
+        "background": "Former equipment rental operations leader.",
+        "evidence_url": "https://yardcast.io/about"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "product",
+        "title": "Rental utilization dashboard released",
+        "summary": "Product update introduces utilization tracking and late return prediction for fleet teams.",
+        "signal_date": "2026-06-01",
+        "strength": 0.78,
+        "source": "product_changelog",
+        "evidence_url": "https://yardcast.io/changelog"
+      },
+      {
+        "signal_type": "customer",
+        "title": "Pilot with regional civil contractor",
+        "summary": "Case study describes a pilot for equipment visibility across six infrastructure jobsites.",
+        "signal_date": "2026-05-25",
+        "strength": 0.72,
+        "source": "case_study",
+        "evidence_url": "https://yardcast.io/case-studies"
+      }
+    ]
+  },
+  {
+    "name": "SafeLift AI",
+    "website_url": "https://safelift.ai",
+    "category": "Jobsite safety intelligence",
+    "vertical": "Construction technology",
+    "buyer": "safety directors and risk teams",
+    "hq_country": "USA",
+    "hq_region": "Chicago, IL",
+    "founded_year": 2022,
+    "employee_count": 34,
+    "stage": "seed",
+    "description": "AI risk detection and safety workflow platform for crane picks, lift plans, and incident prevention.",
+    "source": "public_seed",
+    "mutual_connections": 4,
+    "founders": [
+      {
+        "name": "Jordan Lee",
+        "title": "CEO",
+        "linkedin_url": "https://linkedin.com/in/jordan-lee-demo",
+        "background": "Construction safety operator and computer vision founder.",
+        "evidence_url": "https://safelift.ai/company"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "regulatory",
+        "title": "OSHA reporting workflow published",
+        "summary": "New compliance page explains incident documentation and risk reporting for safety teams.",
+        "signal_date": "2026-06-11",
+        "strength": 0.8,
+        "source": "company_website",
+        "evidence_url": "https://safelift.ai/compliance"
+      },
+      {
+        "signal_type": "hiring",
+        "title": "Hiring construction safety customer lead",
+        "summary": "Careers page lists a customer lead with jobsite safety director experience.",
+        "signal_date": "2026-06-09",
+        "strength": 0.84,
+        "source": "careers_page",
+        "evidence_url": "https://safelift.ai/careers"
+      }
+    ]
+  },
+  {
+    "name": "SubPay",
+    "website_url": "https://subpay.co",
+    "category": "Subcontractor payments and lien workflow",
+    "vertical": "Construction technology",
+    "buyer": "subcontractors and construction finance teams",
+    "hq_country": "USA",
+    "hq_region": "Nashville, TN",
+    "founded_year": 2023,
+    "employee_count": 16,
+    "stage": "bootstrapped",
+    "description": "Payment application, lien waiver, and invoice workflow software for subcontractors.",
+    "source": "public_seed",
+    "mutual_connections": 2,
+    "founders": [
+      {
+        "name": "Nora Feld",
+        "title": "Founder and CEO",
+        "linkedin_url": "https://linkedin.com/in/nora-feld-demo",
+        "background": "Former controller at a specialty contractor.",
+        "evidence_url": "https://subpay.co/about"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "pricing",
+        "title": "Self-serve pricing launched",
+        "summary": "Pricing page now lists subcontractor tiers and payment workflow automation packages.",
+        "signal_date": "2026-06-06",
+        "strength": 0.77,
+        "source": "pricing_page",
+        "evidence_url": "https://subpay.co/pricing"
+      },
+      {
+        "signal_type": "customer",
+        "title": "Specialty contractor testimonial added",
+        "summary": "Homepage adds a case quote about accelerating pay applications and waivers.",
+        "signal_date": "2026-05-30",
+        "strength": 0.7,
+        "source": "homepage",
+        "evidence_url": "https://subpay.co/customers"
+      }
+    ]
+  },
+  {
+    "name": "CrewSignal",
+    "website_url": "https://crewsignal.ai",
+    "category": "Construction labor planning",
+    "vertical": "Construction technology",
+    "buyer": "self-performing contractors and operations leaders",
+    "hq_country": "USA",
+    "hq_region": "Raleigh, NC",
+    "founded_year": 2024,
+    "employee_count": 10,
+    "stage": "pre-seed",
+    "description": "Labor forecasting and crew assignment copilot for self-performing contractors.",
+    "source": "public_seed",
+    "mutual_connections": 0,
+    "founders": [
+      {
+        "name": "Avery Brooks",
+        "title": "Co-founder",
+        "linkedin_url": "https://linkedin.com/in/avery-brooks-demo",
+        "background": "Former construction workforce analyst.",
+        "evidence_url": "https://crewsignal.ai/team"
+      }
+    ],
+    "signals": [
+      {
+        "signal_type": "launch",
+        "title": "Crew planning beta opened",
+        "summary": "Landing page invites contractors to join a beta for AI labor forecasting.",
+        "signal_date": "2026-06-04",
+        "strength": 0.69,
+        "source": "company_website",
+        "evidence_url": "https://crewsignal.ai/beta"
+      }
+    ]
+  }
+]
