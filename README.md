@@ -2,8 +2,6 @@
 
 A local MVP for a VC-style company brain and sourcing engine.
 
-This was built from the interview context: Telescope Partners is building internal tooling to structure meeting notes, market signals, and company data so investors can do faster market analysis and make the firm’s knowledge promptable. This project turns that idea into a working construction-tech sourcing cockpit for finding USA startups before they visibly raise.
-
 ## What It Does
 
 - Ingests startup records from deterministic seed data, with an optional Harmonic-style adapter boundary.
